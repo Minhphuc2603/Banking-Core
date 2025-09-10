@@ -14,6 +14,7 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CoreBanking.MigrationService", "CoreBanking.MigrationService\CoreBanking.MigrationService.csproj", "{B8E38D5C-7A05-490E-9C20-A2A9B8BDBB2C}"
 EndProject
 Global
+
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
 		Debug|x64 = Debug|x64
@@ -71,18 +72,6 @@ Global
 		{1FBCCD04-539B-49D3-B0E9-71CBFBCA79B6}.Release|x64.Build.0 = Release|Any CPU
 		{1FBCCD04-539B-49D3-B0E9-71CBFBCA79B6}.Release|x86.ActiveCfg = Release|Any CPU
 		{1FBCCD04-539B-49D3-B0E9-71CBFBCA79B6}.Release|x86.Build.0 = Release|Any CPU
-		{B8E38D5C-7A05-490E-9C20-A2A9B8BDBB2C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{B8E38D5C-7A05-490E-9C20-A2A9B8BDBB2C}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{B8E38D5C-7A05-490E-9C20-A2A9B8BDBB2C}.Debug|x64.ActiveCfg = Debug|Any CPU
-		{B8E38D5C-7A05-490E-9C20-A2A9B8BDBB2C}.Debug|x64.Build.0 = Debug|Any CPU
-		{B8E38D5C-7A05-490E-9C20-A2A9B8BDBB2C}.Debug|x86.ActiveCfg = Debug|Any CPU
-		{B8E38D5C-7A05-490E-9C20-A2A9B8BDBB2C}.Debug|x86.Build.0 = Debug|Any CPU
-		{B8E38D5C-7A05-490E-9C20-A2A9B8BDBB2C}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{B8E38D5C-7A05-490E-9C20-A2A9B8BDBB2C}.Release|Any CPU.Build.0 = Release|Any CPU
-		{B8E38D5C-7A05-490E-9C20-A2A9B8BDBB2C}.Release|x64.ActiveCfg = Release|Any CPU
-		{B8E38D5C-7A05-490E-9C20-A2A9B8BDBB2C}.Release|x64.Build.0 = Release|Any CPU
-		{B8E38D5C-7A05-490E-9C20-A2A9B8BDBB2C}.Release|x86.ActiveCfg = Release|Any CPU
-		{B8E38D5C-7A05-490E-9C20-A2A9B8BDBB2C}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
